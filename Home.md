@@ -4,6 +4,7 @@ Welcome to the blazor-example wiki!
 
 - Using Blazor WASM
 - Dotnet 6 [Minimal API](https://docs.microsoft.com/en-us/aspnet/core/tutorials/min-web-api?view=aspnetcore-6.0&tabs=visual-studio)
+  - [.Net 7 Preview 1](https://devblogs.microsoft.com/dotnet/asp-net-core-updates-in-net-7-preview-1/)
 - [Material Design](https://github.com/Material-Blazor/Material.Blazor) for style and components
 - Blazor functional tests - phase 2 for Lunch & Learn
 - Unit tests?
