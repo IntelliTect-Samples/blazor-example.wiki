@@ -1,5 +1,10 @@
 Welcome to the blazor-example wiki!
 
+## Lunch & Learn Points
+- N2Y's choices and strategy
+- Blazor pitfalls
+- Talk to Casey, Grant, Brian
+
 ## Design considerations
 
 - Using Blazor WASM
