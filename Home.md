@@ -5,15 +5,16 @@ Welcome to the blazor-example wiki!
 - Using Blazor WASM
 - Dotnet 6 [Minimal API](https://docs.microsoft.com/en-us/aspnet/core/tutorials/min-web-api?view=aspnetcore-6.0&tabs=visual-studio)
 - [Material Design](https://github.com/Material-Blazor/Material.Blazor) for style and components
-- Blazor functional tests?
-- 
+- Blazor functional tests - phase 2 for Lunch & Learn
+- Unit tests?
 
 ## App Ideas
 - Recipe keeper
 - Podcast app
 
 ## Persistence layer
-- No-SQL?
+- No-SQL? CosmosBD? MongoDB?  Firebase?
+- Swagger generator for Blazor client?
 
 
 ## Hosting considerations
