@@ -1,7 +1,7 @@
 Welcome to the blazor-example wiki!
 
 ## Lunch & Learn Points
-- N2Y's choices and strategy
+- Client's choices and strategy
 - Blazor pitfalls
   - Snippets (and some other context menus) don't appear in Blazor code blocks the same as other C# code. Might be another compelling reason to split out the @code blocks into companion .cs files
 - Talk to Casey, Grant, Brian
