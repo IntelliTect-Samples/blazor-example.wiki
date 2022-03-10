@@ -26,4 +26,4 @@ Welcome to the blazor-example wiki!
 
 ## Hosting considerations
 - Azure?
--  
+- AWS? Static website hosted in an s3 bucket...
