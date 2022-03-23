@@ -4,6 +4,7 @@ Welcome to the blazor-example wiki!
 - Client's choices and strategy
 - Blazor pitfalls
   - Snippets (and some other context menus) don't appear in Blazor code blocks the same as other C# code. Might be another compelling reason to split out the @code blocks into companion .cs files
+- Show magic of how `EventCallback<T>` gets converted into either an async or sync method call
 - Talk to Casey, Grant, Brian
 
 ## Design considerations
