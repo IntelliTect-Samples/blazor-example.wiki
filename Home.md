@@ -19,6 +19,7 @@ Welcome to the blazor-example wiki!
 ## App Ideas
 - Recipe keeper
 - Podcast app
+- Good arch examples here: https://github.com/dotnet-architecture/eShopOnWeb
 
 ## Persistence layer
 - No-SQL? CosmosBD? MongoDB?  Firebase?
